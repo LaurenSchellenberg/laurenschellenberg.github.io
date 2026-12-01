@@ -216,19 +216,19 @@ kramdown:
 
 
 # These settings control the types of collections used by the template
-collections:
-  teaching:
-    output: 
-    permalink:
-  publications:
-    output:
-    permalink:
-  portfolio:
-    output:
-    permalink:
-  talks:
-    output:
-    permalink:
+#collections:
+  #teaching:
+   # output: 
+   # permalink:
+ # publications:
+  #  output:
+  #  permalink:
+#  portfolio:
+ #   output:
+ #   permalink:
+#  talks:
+ #   output:
+ #   permalink:
 
 
 # These settings control how pages and collections are included in the site
