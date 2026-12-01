@@ -8,3 +8,6 @@ redirect_from:
 ---
 
 
+I am a PhD candidate in McGill's Department of Integrated Studies in Education. 
+
+This page is under construction :)
