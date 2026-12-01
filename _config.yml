@@ -23,13 +23,9 @@ repository               : "LaurenSchellenberg/laurenschellenberg.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "Schellenberg profile photo.jpg"
   name             : "Lauren Schellenberg"
-  pronouns         : # example: "she/her"  
   bio              : "PhD candidate, McGill University"
-  location         : "Earth"
-  employer         : "Red Brick University"
-  uri              : # URL
   email            : "Lauren.Schellenberg@mail.McGill.ca" 
 
   # Academic websites
